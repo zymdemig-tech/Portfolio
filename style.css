@@ -381,4 +381,9 @@ footer {
   .section {
     padding: 70px 6%;
   }
+  .form-note {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-top: 6px;
+}
 }
