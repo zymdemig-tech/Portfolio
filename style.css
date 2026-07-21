@@ -113,6 +113,7 @@ a {
 
 .btn.primary:hover {
   background: #1d4ed8;
+  transform: translateY(-2px);
 }
 
 .btn.secondary {
@@ -123,6 +124,7 @@ a {
 
 .btn.secondary:hover {
   background: #eaf1ff;
+  transform: translateY(-2px);
 }
 
 .hero-photo {
@@ -138,6 +140,11 @@ a {
   border-radius: 24px;
   border: 6px solid #ffffff;
   box-shadow: 0 18px 45px rgba(37, 99, 235, 0.18);
+  transition: transform 0.3s ease;
+}
+
+.hero-photo img:hover {
+  transform: scale(1.03);
 }
 
 .section {
@@ -189,12 +196,15 @@ a {
   border-radius: 20px;
   padding: 22px;
   box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover,
-.project-card:hover {
+.project-card:hover,
+.contact-box:hover,
+.contact-form:hover {
   transform: translateY(-4px);
-  transition: 0.3s ease;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.10);
 }
 
 .card h3,
@@ -269,6 +279,14 @@ a {
   word-break: break-word;
 }
 
+.contact-box a {
+  color: #2563eb;
+}
+
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
 .contact-form {
   display: grid;
   gap: 14px;
@@ -311,6 +329,21 @@ footer {
   color: #6b7280;
   border-top: 1px solid #e5e7eb;
   background: #ffffff;
+}
+
+.fade-in {
+  animation: fadeUp 0.8s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (max-width: 900px) {
