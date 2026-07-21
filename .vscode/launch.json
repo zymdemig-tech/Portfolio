@@ -1,0 +1,12 @@
+{
+    "configurations": [
+        
+
+    {
+        "name": "Attach to Integrated Browser",
+        "request": "attach",
+        "type": "editor-browser",
+        "webRoot": "${workspaceFolder}"
+    }
+    ]
+}
